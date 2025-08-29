@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delícias da Vila - Cardápio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    /* Estilos personalizados */
+    body {
+      background-color:#fff8f0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .container {
+      margin-top: 40px;
+      margin-bottom: 60px;
+    }
+    h1, p {
+      text-align: center;
+    }
+    .botao-accordion {
+      background-color: #f2e2ce;
+    }
+    .corpo-accordion {
+      background-color: #ffffff;
+    }
+    .imagem-produto {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    footer {
+      background-color: #f2e2ce;
+      padding: 15px;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .secao-formulario {
+      margin-top: 60px;
+    }
+    .botao-personalizado {
+      background-color: #c47f2d;
+      color: white;
+      border: none;
+    }
+    .botao-personalizado:hover {
+      background-color: #a5661f;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Título -->
+    <h1>🍞 Delícias da Vila</h1>
+    <p>Padaria artesanal com gostinho de casa. Confira nosso cardápio e faça sua encomenda!</p>
+
+    <!-- Accordion com o menu -->
+    <div class="accordion" id="menuPadaria">
+
+      <!-- Categoria Pães -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="cabecalhoPaes">
+          <button class="accordion-button botao-accordion" type="button" data-bs-toggle="collapse" data-bs-target="#paes" aria-expanded="true" aria-controls="paes">
+            🥖 Pães Artesanais
+          </button>
+        </h2>
+        <div id="paes" class="accordion-collapse collapse show corpo-accordion" aria-labelledby="cabecalhoPaes" data-bs-parent="#menuPadaria">
+          <div class="accordion-body">
+            <div class="row text-center">
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1608198093002-ad4e00548459" alt="Pão Francês" class="imagem-produto" />
+                <p><strong>Pão Francês</strong><br>R$ 1,00 (unidade)</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1542834369-f10ebf06d3cb" alt="Pão Integral" class="imagem-produto" />
+                <p><strong>Pão Integral</strong><br>R$ 6,00</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1608198093002-ad4e00548459" alt="Pão Natural" class="imagem-produto" />
+                <p><strong>Pão de Fermentação Natural</strong><br>R$ 10,00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categoria Bolos -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="cabecalhoBolos">
+          <button class="accordion-button botao-accordion collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bolos" aria-expanded="false" aria-controls="bolos">
+            🍰 Bolos & Tortas
+          </button>
+        </h2>
+        <div id="bolos" class="accordion-collapse collapse corpo-accordion" aria-labelledby="cabecalhoBolos" data-bs-parent="#menuPadaria">
+          <div class="accordion-body">
+            <div class="row text-center">
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1601979031925-2f14f1fbed7d" alt="Bolo de Fubá" class="imagem-produto" />
+                <p><strong>Bolo de Fubá com Goiabada</strong><br>R$ 7,00 (fatia)</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1612197522788-84774f59f040" alt="Bolo de Chocolate" class="imagem-produto" />
+                <p><strong>Bolo de Chocolate Cremoso</strong><br>R$ 8,00 (fatia)</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1627494663416-bd04de8e1430" alt="Torta de Limão" class="imagem-produto" />
+                <p><strong>Torta de Limão</strong><br>R$ 9,00 (fatia)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categoria Doces -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="cabecalhoDoces">
+          <button class="accordion-button botao-accordion collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#doces" aria-expanded="false" aria-controls="doces">
+            🍬 Doces Tradicionais
+          </button>
+        </h2>
+        <div id="doces" class="accordion-collapse collapse corpo-accordion" aria-labelledby="cabecalhoDoces" data-bs-parent="#menuPadaria">
+          <div class="accordion-body">
+            <ul>
+              <li><strong>Brigadeiro:</strong> R$ 2,00 (unidade)</li>
+              <li><strong>Beijinho:</strong> R$ 2,00 (unidade)</li>
+              <li><strong>Quindim:</strong> R$ 4,00 (unidade)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categoria Bebidas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="cabecalhoBebidas">
+          <button class="accordion-button botao-accordion collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#bebidas" aria-expanded="false" aria-controls="bebidas">
+            ☕ Bebidas
+          </button>
+        </h2>
+        <div id="bebidas" class="accordion-collapse collapse corpo-accordion" aria-labelledby="cabecalhoBebidas" data-bs-parent="#menuPadaria">
+          <div class="accordion-body">
+            <ul>
+              <li><strong>Café Coado:</strong> R$ 3,00</li>
+              <li><strong>Chocolate Quente:</strong> R$ 5,00</li>
+              <li><strong>Suco Natural:</strong> R$ 6,00</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Seção do formulário de encomenda -->
+    <div class="secao-formulario">
+      <h3 class="text-center mt-5">📦 Faça sua Encomenda</h3>
+      <form>
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label for="nome" class="form-label">Nome completo</label>
+            <input type="text" id="nome" class="form-control" placeholder="Digite seu nome" required />
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="telefone" class="form-label">Telefone</label>
+            <input type="tel" id="telefone" class="form-control" placeholder="(00) 00000-0000" required />
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="produto" class="form-label">Produto desejado</label>
+            <input type="text" id="produto" class="form-control" placeholder="Ex: Bolo de Fubá" required />
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="dataRetirada" class="form-label">Data para retirada</label>
+            <input type="date" id="dataRetirada" class="form-control" required />
+          </div>
+          <div class="col-12 mb-3">
+            <label for="observacoes" class="form-label">Observações</label>
+            <textarea id="observacoes" class="form-control" rows="3" placeholder="Ex: Sem açúcar, aniversário, etc."></textarea>
+          </div>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn botao-personalizado">Enviar Encomenda</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="text-center mt-5">
+      <p><small>&copy; 2025 Delícias da Vila - Todos os direitos reservados.</small></p>
+    </footer>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
